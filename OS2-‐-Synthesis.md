@@ -1,3 +1,23 @@
+# Attention, les images n'ont pas bien chargées ici, donc je recommande de télécharger ce pdf pour étudier en toute sérénité 
+
+[Ok bienvenue dans les révisions de OS 2.pdf](https://github.com/user-attachments/files/22038980/Ok.bienvenue.dans.les.revisions.de.OS.2.pdf)
+
+## lien utiles : 
+**Questions d'examens**: 
+https://docs.google.com/document/d/1v65NlFNNHAoVokL9Dp_si5T3EkoqhFLP5fJm9zTMW54/edit?tab=t.0#heading=h.elo75c2apfxe
+
+**Mes conv avec ChatGpt** : 
+https://chatgpt.com/c/7f6f4de3-4e06-4f7c-b32d-0c7b2320e6ca
+
+https://chatgpt.com/c/68a73bcf-713c-8325-8e1c-93cd1628dae6
+
+dernier doc qui montre les pseudo code des algoritmes de OS2 : 
+
+
+[algos cours.pdf](https://github.com/user-attachments/files/22039012/algos.cours.pdf)
+
+
+
 donc on va pas aller se balader dans le syllabus du cours il est tout simplement illisible ça c'est une certitude 
 Donc on va ensemble étudier avec la so called technique de léon, l'intégration par métaphore et on va passer ensemble sur toutes les questions qu'on peut retrouver à l'examen
 Zéééé partiii
